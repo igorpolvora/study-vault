@@ -11,10 +11,14 @@
             "id": "0243cf60c5fb20e3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "HTML/html-03-listas-e-tabelas.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "html-03-listas-e-tabelas"
             }
           }
         ]
@@ -184,7 +188,12 @@
   },
   "active": "c468fd4d13cb1c8b",
   "lastOpenFiles": [
+    "HTML/html-01-fundamentos.md",
+    "HTML/Não confirmado 256649.crdownload",
+    "HTML/html-02-texto-e-agrupamento.md",
+    "HTML/Não confirmado 848074.crdownload",
     "HTML/Bloco 2 — Texto, agrupamento e atributos padrão.md",
+    "HTML/html-03-listas-e-tabelas.md",
     "HTML/Bloco 1 — Fundamentos do HTML.md",
     "Bloco 2 — Texto, agrupamento e atributos padrão.md",
     "Bloco 1 — Fundamentos do HTML.md",

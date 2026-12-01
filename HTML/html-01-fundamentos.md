@@ -1,6 +1,7 @@
 ---
-
-## tags: [html, estudo, bloco-1] aliases: [HTML - Bloco 1]
+tags: [html, estudo, bloco-1]
+aliases: [HTML - Bloco 1]
+---
 
 # Bloco 1 — Fundamentos do HTML
 
@@ -14,14 +15,15 @@ Voltar ao [[html-00-indice]]
 
 ## 1.1 O que é HTML
 
-**HTML** (_HyperText Markup Language_) é uma **linguagem de marcação**. Ela **descreve a estrutura e o significado** do conteúdo de uma página: isto é um título, isto é um parágrafo, isto é um link.
+**HTML** (*HyperText Markup Language*) é uma **linguagem de marcação**. Ela **descreve a estrutura e o significado** do conteúdo de uma página: isto é um título, isto é um parágrafo, isto é um link.
 
-> [!warning] HTML não é linguagem de programação Ela não tem variáveis, condições nem laços. Quem decide a _aparência_ é o CSS; quem dá _comportamento_ é o JavaScript. O HTML fica com a **estrutura**.
+> [!warning] HTML não é linguagem de programação
+> Ela não tem variáveis, condições nem laços. Quem decide a *aparência* é o CSS; quem dá *comportamento* é o JavaScript. O HTML fica com a **estrutura**.
 
 **Como funciona na prática:**
 
 1. O navegador baixa o arquivo `.html` (texto puro).
-2. Ele lê o texto e constrói uma árvore de objetos chamada **DOM** (_Document Object Model_).
+2. Ele lê o texto e constrói uma árvore de objetos chamada **DOM** (*Document Object Model*).
 3. A partir do DOM, desenha a página na tela.
 
 Por isso um erro de HTML raramente "quebra" a página: o navegador tenta corrigir e seguir em frente. Isso é conveniente, mas esconde problemas, e é um dos motivos para validar o código.
@@ -36,15 +38,16 @@ Por isso um erro de HTML raramente "quebra" a página: o navegador tenta corrigi
 <p class="aviso">Olá, mundo!</p>
 ```
 
-|Parte|No exemplo|Papel|
-|---|---|---|
-|Tag de abertura|`<p class="aviso">`|Começa o elemento|
-|Atributo|`class="aviso"`|Informação extra sobre o elemento|
-|Conteúdo|`Olá, mundo!`|O que o elemento envolve|
-|Tag de fechamento|`</p>`|Termina o elemento|
-|**Elemento**|tudo junto|Abertura + conteúdo + fechamento|
+| Parte | No exemplo | Papel |
+|-------|-----------|-------|
+| Tag de abertura | `<p class="aviso">` | Começa o elemento |
+| Atributo | `class="aviso"` | Informação extra sobre o elemento |
+| Conteúdo | `Olá, mundo!` | O que o elemento envolve |
+| Tag de fechamento | `</p>` | Termina o elemento |
+| **Elemento** | tudo junto | Abertura + conteúdo + fechamento |
 
-> [!note] Tag ≠ elemento _Tag_ é só a marcação (`<p>`, `</p>`). _Elemento_ é o conjunto completo. No dia a dia as pessoas misturam os termos, mas é útil saber a diferença.
+> [!note] Tag ≠ elemento
+> *Tag* é só a marcação (`<p>`, `</p>`). *Elemento* é o conjunto completo. No dia a dia as pessoas misturam os termos, mas é útil saber a diferença.
 
 ### Atributos
 
@@ -94,16 +97,17 @@ Nomes de **tags** e de **atributos** em HTML **não diferenciam maiúsculas de m
 <p class="x">Funciona igual</p>
 ```
 
-> [!tip] Convenção Escreva tudo em **minúsculas**. É o padrão da comunidade e facilita a leitura.
+> [!tip] Convenção
+> Escreva tudo em **minúsculas**. É o padrão da comunidade e facilita a leitura.
 
 **Onde a diferença de caixa importa:**
 
-|Item|Diferencia maiúsculas?|
-|---|---|
-|Nome de tag e de atributo|Não|
-|Valor de `id` e `class`|**Sim** (`Menu` ≠ `menu`)|
-|Caminhos e URLs de arquivos|**Sim**, em muitos servidores (Linux)|
-|Nomes de entidades (`&eacute;` vs `&Eacute;`)|**Sim**|
+| Item | Diferencia maiúsculas? |
+|------|------------------------|
+| Nome de tag e de atributo | Não |
+| Valor de `id` e `class` | **Sim** (`Menu` ≠ `menu`) |
+| Caminhos e URLs de arquivos | **Sim**, em muitos servidores (Linux) |
+| Nomes de entidades (`&eacute;` vs `&Eacute;`) | **Sim** |
 
 Isso explica um erro clássico: a imagem funciona no seu computador (Windows) e some depois de publicar no servidor, porque o arquivo é `Foto.jpg` e o código pede `foto.jpg`.
 
@@ -121,16 +125,16 @@ Alguns caracteres têm **significado especial** para o HTML (por exemplo `<` abr
 
 **Entidades mais usadas:**
 
-|Entidade|Resultado|Para que serve|
-|---|---|---|
-|`&lt;`|`<`|Menor que|
-|`&gt;`|`>`|Maior que|
-|`&amp;`|`&`|E comercial|
-|`&quot;`|`"`|Aspas duplas|
-|`&apos;`|`'`|Apóstrofo|
-|`&nbsp;`|(espaço)|Espaço que **não quebra linha**|
-|`&copy;`|©|Copyright|
-|`&euro;`|€|Euro|
+| Entidade | Resultado | Para que serve |
+|----------|-----------|----------------|
+| `&lt;` | `<` | Menor que |
+| `&gt;` | `>` | Maior que |
+| `&amp;` | `&` | E comercial |
+| `&quot;` | `"` | Aspas duplas |
+| `&apos;` | `'` | Apóstrofo |
+| `&nbsp;` | (espaço) | Espaço que **não quebra linha** |
+| `&copy;` | © | Copyright |
+| `&euro;` | € | Euro |
 
 **Exemplo: mostrar código dentro da página**
 
@@ -138,10 +142,9 @@ Alguns caracteres têm **significado especial** para o HTML (por exemplo `<` abr
 <p>Para criar um parágrafo use &lt;p&gt;texto&lt;/p&gt;.</p>
 ```
 
-Resultado no navegador: _Para criar um parágrafo use `<p>texto</p>`._
+Resultado no navegador: *Para criar um parágrafo use `<p>texto</p>`.*
 
 > [!warning] Cuidados
-> 
 > - Se escrever `<p>` direto no texto, o navegador interpreta como tag e o texto some.
 > - **Não use `&nbsp;` para "empurrar" layout** (vários `&nbsp;` seguidos). Para espaçamento use CSS.
 > - Com `<meta charset="UTF-8">`, acentos e `ç` podem ser escritos direto, sem entidade.
@@ -162,10 +165,9 @@ Resultado no navegador: _Para criar um parágrafo use `<p>texto</p>`._
 - Marcar seções (`<!-- Início do menu -->`).
 
 > [!warning] Regras
-> 
 > - O comentário **fica visível no código-fonte** (qualquer pessoa vê com "Exibir código-fonte"). Nunca coloque senhas, chaves ou informações sensíveis.
 > - Comentários **não podem ser aninhados**.
-> - Comente o _porquê_, não o óbvio.
+> - Comente o *porquê*, não o óbvio.
 
 ---
 
@@ -179,19 +181,19 @@ espaços e
 quebras.</p>
 ```
 
-Resultado: _Linha com muitos espaços e quebras._
+Resultado: *Linha com muitos espaços e quebras.*
 
 **Consequências:**
 
 - A **indentação** do código serve só para humanos. Indente à vontade (convenção: 2 ou 4 espaços).
 - Para controlar espaço de verdade:
 
-|Necessidade|Solução|
-|---|---|
-|Quebra de linha dentro do texto|`<br>`|
-|Preservar espaços e quebras exatamente|`<pre>` (Bloco 2)|
-|Espaço fixo pontual|`&nbsp;`|
-|Espaçamento de layout|CSS (Bloco 7)|
+| Necessidade | Solução |
+|-------------|---------|
+| Quebra de linha dentro do texto | `<br>` |
+| Preservar espaços e quebras exatamente | `<pre>` (Bloco 2) |
+| Espaço fixo pontual | `&nbsp;` |
+| Espaçamento de layout | CSS (Bloco 7) |
 
 ---
 
@@ -217,7 +219,7 @@ Todo documento HTML segue este esqueleto:
 
 ### `<!DOCTYPE html>`
 
-- Declaração (não é uma tag HTML comum) que diz ao navegador para usar o **modo padrão** (_standards mode_).
+- Declaração (não é uma tag HTML comum) que diz ao navegador para usar o **modo padrão** (*standards mode*).
 - Sem ela, o navegador entra em **quirks mode** e pode renderizar de forma inconsistente.
 - Deve ser a **primeira linha** do arquivo.
 
@@ -235,11 +237,11 @@ Todo documento HTML segue este esqueleto:
 
 Elemento vazio que descreve o documento. Os três essenciais:
 
-|Meta|Função|
-|---|---|
-|`<meta charset="UTF-8">`|Codificação de caracteres. Coloque logo no início do `head`; evita acentos quebrados ("PortfÃ³lio")|
-|`<meta name="viewport" content="width=device-width, initial-scale=1.0">`|Faz a página se ajustar à largura de celulares|
-|`<meta name="description" content="...">`|Resumo da página, usado por buscadores (veja SEO, Bloco 8)|
+| Meta | Função |
+|------|--------|
+| `<meta charset="UTF-8">` | Codificação de caracteres. Coloque logo no início do `head`; evita acentos quebrados ("PortfÃ³lio") |
+| `<meta name="viewport" content="width=device-width, initial-scale=1.0">` | Faz a página se ajustar à largura de celulares |
+| `<meta name="description" content="...">` | Resumo da página, usado por buscadores (veja SEO, Bloco 8) |
 
 ### `<body>`
 
@@ -263,15 +265,15 @@ html
 
 ## 1.8 Erros comuns
 
-|Erro|Sintoma|Correção|
-|---|---|---|
-|Esquecer `<!DOCTYPE html>`|Layout estranho (quirks mode)|Primeira linha do arquivo|
-|Sem `<meta charset="UTF-8">`|Acentos viram símbolos|Adicionar no `head`|
-|Esquecer `lang`|Leitor de tela lê com sotaque errado|`<html lang="pt-BR">`|
-|Tags fechadas fora de ordem|Comportamento imprevisível|Fechar na ordem inversa|
-|Maiúsculas/minúsculas no nome de arquivo|Imagem some após publicar|Padronizar em minúsculas|
-|`<` solto no texto|Texto desaparece|Usar `&lt;`|
-|Informação sensível em comentário|Vazamento no código-fonte|Nunca comentar segredos|
+| Erro | Sintoma | Correção |
+|------|---------|----------|
+| Esquecer `<!DOCTYPE html>` | Layout estranho (quirks mode) | Primeira linha do arquivo |
+| Sem `<meta charset="UTF-8">` | Acentos viram símbolos | Adicionar no `head` |
+| Esquecer `lang` | Leitor de tela lê com sotaque errado | `<html lang="pt-BR">` |
+| Tags fechadas fora de ordem | Comportamento imprevisível | Fechar na ordem inversa |
+| Maiúsculas/minúsculas no nome de arquivo | Imagem some após publicar | Padronizar em minúsculas |
+| `<` solto no texto | Texto desaparece | Usar `&lt;` |
+| Informação sensível em comentário | Vazamento no código-fonte | Nunca comentar segredos |
 
 ---
 
@@ -313,7 +315,6 @@ Depois abra no navegador e compare com a sua previsão.
 Crie a pasta `portfolio/` com um arquivo `index.html` que atenda:
 
 **Requisitos**
-
 1. `<!DOCTYPE html>` na primeira linha.
 2. `<html>` com o idioma correto.
 3. No `head`: charset UTF-8, viewport, uma `description` de uma frase e um `title` com o seu nome.
@@ -322,7 +323,6 @@ Crie a pasta `portfolio/` com um arquivo `index.html` que atenda:
 6. Uma frase que mostre `<p>` como texto usando entidades.
 
 **Critérios de conclusão**
-
 - Abre sem acentos quebrados.
 - Passa no [Validador do W3C](https://validator.w3.org/) sem erros.
 - Está em um repositório Git com um commit descritivo.
