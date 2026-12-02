@@ -69,11 +69,11 @@ Fica dentro do `<head>` (visto no Bloco 1) e **não aparece na página**:
 
 Aparece na **aba do navegador**, nos **favoritos** e como **título do resultado nas buscas**.
 
-| `title` | `h1` |
-|---------|------|
-| Está no `head` | Está no `body` |
-| Identifica a página **de fora** (aba, buscador) | Título visível **dentro** da página |
-| Deve ser **único por página** e curto (aprox. 50–60 caracteres) | Um por página |
+| `title`                                                         | `h1`                                |
+| --------------------------------------------------------------- | ----------------------------------- |
+| Está no `head`                                                  | Está no `body`                      |
+| Identifica a página **de fora** (aba, buscador)                 | Título visível **dentro** da página |
+| Deve ser **único por página** e curto (aprox. 50–60 caracteres) | Um por página                       |
 
 ---
 
